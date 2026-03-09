@@ -82,3 +82,6 @@ Without this setting, DRM plane can be activated only for the half of screen. Ex
 # Serial Port access using USB Serial Gadget Configuration
 The rootfs of your system must be modified to launch the specific SystemD units. See the details in the [Commit c2adf4b](https://github.com/tb371fc-desktop/linux-android-msm-lenovo-p12/commit/c2adf4b4886653a01c1f6b210ed8e2b667830bd1)
 
+# Issues
+* Display image refreshing is buggy, looks like it skips frames sometimes making it barely usable
+* Gnome Mutter is not loading expecting Kernel Mode Setting (KMS) Universal Planes API which are not available on current MDM DRM driver
