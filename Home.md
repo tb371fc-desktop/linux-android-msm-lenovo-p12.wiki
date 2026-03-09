@@ -84,4 +84,4 @@ The rootfs of your system must be modified to launch the specific SystemD units.
 
 # Issues
 * Display image refreshing is buggy, looks like it skips frames sometimes making it barely usable
-* Gnome Mutter is not loading expecting Kernel Mode Setting (KMS) Universal Planes API which are not available on current MDM DRM driver
+* Gnome Mutter is not loading expecting Kernel Mode Setting (KMS) Universal Planes API which is not available on current MSM DRM driver
