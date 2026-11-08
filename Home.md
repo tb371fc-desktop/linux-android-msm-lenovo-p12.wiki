@@ -1,4 +1,5 @@
 <img width="800" alt="tb371fc-gnome" src="https://github.com/user-attachments/assets/6aea3268-f518-4aa2-9861-3ba68510eeeb" />
+<img width="800" alt="Screenshot From 2026-11-08 14-58-34" src="https://github.com/user-attachments/assets/c88af9a3-b08b-4250-a41f-7ceeb440bcb4" />
 
 # Overview
 
