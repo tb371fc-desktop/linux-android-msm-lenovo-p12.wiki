@@ -34,17 +34,17 @@ Mainline Device Tree & kernel bring-up status for the **Lenovo Xiaoxin Pad Pro 1
 | --- | --- | --- |
 | **Internal UFS Memory** | ✅ Working | Internal UFS storage works. |
 | **USB 2.0** | ✅ Working | USB 2.0 host/peripheral functionality works. |
-| **Touchscreen** | ✅ Working | Works fine without noted issues (`NT36xxx`).<br>🧪 **Stylus / Pen**: Not tested yet. |
-| **Backlight** | ⚠️ Partial / Issues | Uses two independent backlight controllers (`KTZ8866`). Currently the system adjusts only one, causing parts of the screen to have uneven brightness. |
-| **Display Controller** | 🟡 Workaround | DRM planes work with direct scanout of overlays (`NT36532` dual-DSI with DSC). First-time initialization has issues, but a stable workaround (initializing the right half first) resolves it and it works without issues afterward. |
+| **Touchscreen** | ✅ Working | Works without known issues (`NT36xxx`).<br>🧪 **Stylus / Pen**: Not tested yet. |
+| **Backlight** | ⚠️ Partial / Issues | Uses two independent backlight controllers (`KTZ8866`). Currently, the system adjusts only one, causing uneven brightness across parts of the screen. |
+| **Display Controller** | 🟡 Workaround | DRM planes work with direct scanout of overlays (`MDSS/DPU` driving `NT36532` dual-DSI with DSC). First-time initialization has issues, but a stable workaround (initializing the right half first) resolves the problem, after which it works reliably. |
 | **Wireless (Wi-Fi / Bluetooth)** | ✅ Working | Wi-Fi and Bluetooth (`QCA6390`) work without issues. |
 | **GPU Rendering** | ✅ Working | Reports working OpenGL and Vulkan. |
 | **HW Video Decoding** | ✅ Working | Qualcomm Venus reports support for **H.264**, **VP9**, **VP8**, and **HEVC**. |
 | **Battery Fuel Gauge** | ✅ Working | Reports current charge level as well as charging/discharging state (`MM8013`). |
-| **Charger** | ⚠️ Partial / Issues | Works, but charging is slow. Likely requires the auxiliary charger to be enabled. SMB5 driver has been backported. |
+| **Charger** | ⚠️ Partial / Issues | Works, but charging is slow. Likely requires the auxiliary charger to be enabled. The SMB5 driver has been backported. |
 | **Type-C: USB 3.x** | ✅ Working | USB works at SuperSpeedPlus. |
 | **Type-C: Wall Charger (PD)** | ✅ Working | Negotiates USB-PD voltages (**9V** tested; 🧪 **12V** not tested yet). |
-| **Type-C: Alt-Modes (DisplayPort)** | ⚠️ Partial / Issues | External DisplayPort monitor is recognized, but no image is displayed yet. |
+| **Type-C: Alt-Modes (DisplayPort)** | ⚠️ Partial / Issues | An external DisplayPort monitor is detected, but no image is displayed yet. |
 
 ---
 
@@ -61,4 +61,5 @@ Mainline Device Tree & kernel bring-up status for the **Lenovo Xiaoxin Pad Pro 1
 7. 📋 **Cameras** — Front and rear camera sensors
 8. 📋 **Fingerprint Sensor** — Biometric reader
 9. 📋 **Hall Sensor** — Magnetic cover/lid detection
-10. 📋 **External Cover-Keyboard** — Pogo-pin / magnetic keyboard cover support
+10. 📋 **External Keyboard Cover** — Pogo-pin / magnetic keyboard cover support
+
