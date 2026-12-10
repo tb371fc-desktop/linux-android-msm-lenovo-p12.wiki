@@ -52,7 +52,7 @@ Mainline Device Tree & kernel bring-up status for the **Lenovo Xiaoxin Pad Pro 1
 
 > Ordered by tentative priority.
 
-1. 📋 **Fast Battery Charging** — Enable auxiliary charger (`smb1398`)
+1. 📋 **Fast Battery Charging** — Enable auxiliary charger (`smb1396`)
 2. 📋 **Device Sleep / Resume** — Suspend and resume support
 3. 📋 **Audio (Sound / Microphone)** — Speakers, audio routing, and microphones
 4. 📋 **Pen Charger** — Stylus charging support
