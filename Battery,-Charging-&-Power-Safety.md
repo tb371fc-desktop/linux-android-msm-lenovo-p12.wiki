@@ -13,7 +13,7 @@
 
 | Component | Hardware | Mainline Driver / Status |
 | --- | --- | --- |
-| **Battery Pack** | Lenovo `L21D2P31` (1S2P: 2 parallel cells, 3.87 V nominal, 4.45 V max, 10000 mAh rated / 10200 mAh typical) | Single `simple-battery` node (`battery`) in [`sm8250-lenovo-tb371fc.dts`](arch/arm64/boot/dts/qcom/sm8250-lenovo-tb371fc.dts) |
+| **Battery Pack** | Lenovo `L21D2P31` (1S2P: 2 parallel cells, 3.87 V nominal, 4.45 V max, 10000 mAh rated / 10200 mAh typical) | Single `simple-battery` node (`battery`) in [`sm8250-lenovo-tb371fc.dts`](../../tree/tb371fc-desktop-linux-6.12/arch/arm64/boot/dts/qcom/sm8250-lenovo-tb371fc.dts) |
 | **Fuel Gauge (BMS)** | Mitsumi `MM8013` (I2C `0x55`) | `mitsumi,mm8013` (`drivers/power/supply/mm8013.c`) — working; uses built-in IC configuration (does not read the DT battery node) |
 | **Primary Charger** | Qualcomm `PM8150B` (SMB5) | Backported `qcom_smbx` (`drivers/power/supply/qcom_smbx.c`) — working with static limits |
 | **Secondary Charge Pump** | Qualcomm `SMB1396` (I2C `0x34`) | Not supported in mainline yet |
