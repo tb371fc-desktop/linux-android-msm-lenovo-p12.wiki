@@ -3,6 +3,8 @@
 <img width="800" alt="Screenshot" src="https://github.com/user-attachments/assets/64ae64fb-105f-4d28-8e8a-7b7e3b4193eb" />
 
 # ⚠️ **Battery & Charging Notice (Read Before Use)**
+
+> [!WARNING]
 >
 > Battery monitoring (`MM8013`) and charging (`PM8150B` via `qcom_smbx`) are **working and conservatively limited** (`4.30 V` max voltage, `1.5 A` max current), making daily use **relatively safe for experienced users** if you keep three precautions in mind:
 > 1. **Charging is intentionally slow and capped** — thermal throttling (`cooling-maps`) and the secondary `SMB1396` charge pump are not yet active, so avoid heavy load/heat while charging.
