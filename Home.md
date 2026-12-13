@@ -2,6 +2,15 @@
 
 <img width="800" alt="Screenshot" src="https://github.com/user-attachments/assets/64ae64fb-105f-4d28-8e8a-7b7e3b4193eb" />
 
+# ⚠️ **Battery & Charging Notice (Read Before Use)**
+>
+> Battery monitoring (`MM8013`) and charging (`PM8150B` via `qcom_smbx`) are **working and conservatively limited** (`4.30 V` max voltage, `1.5 A` max current), making daily use **relatively safe for experienced users** if you keep three precautions in mind:
+> 1. **Charging is intentionally slow and capped** — thermal throttling (`cooling-maps`) and the secondary `SMB1396` charge pump are not yet active, so avoid heavy load/heat while charging.
+> 2. **Do not let the battery deep-drain without a power daemon** — the kernel does not auto-poweroff at `0%` (`3.4 V`).
+> 3. **Configure UPower to `PowerOff` (or `Hibernate`)** — change `CriticalPowerAction` from `Sleep`/`HybridSleep` to `PowerOff` (or `Hibernate` if swap is configured) in `/etc/UPower/UPower.conf` so the tablet does not keep draining in RAM sleep.
+>
+> See [Battery, Charging & Power Safety](../Battery,-Charging-&-Power-Safety) for full test data and configuration details.
+
 # Overview
 
 The main 6.12 kernel branch:
