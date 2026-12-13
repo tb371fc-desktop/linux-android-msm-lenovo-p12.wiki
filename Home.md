@@ -9,7 +9,7 @@
 > 2. **Do not let the battery deep-drain without a power daemon** — the kernel does not auto-poweroff at `0%` (`3.4 V`).
 > 3. **Configure UPower to `PowerOff` (or `Hibernate`)** — change `CriticalPowerAction` from `Sleep`/`HybridSleep` to `PowerOff` (or `Hibernate` if swap is configured) in `/etc/UPower/UPower.conf` so the tablet does not keep draining in RAM sleep.
 >
-> See [Battery, Charging & Power Safety](../Battery,-Charging-&-Power-Safety) for full test data and configuration details.
+> See [Battery, Charging & Power Safety](./Battery,-Charging-&-Power-Safety) for full test data and configuration details.
 
 # Overview
 
