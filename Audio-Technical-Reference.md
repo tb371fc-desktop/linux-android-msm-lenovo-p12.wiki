@@ -1,5 +1,3 @@
-# Lenovo Xiaoxin Pad Pro 12.7 (`TB371FC`) — Audio Technical Reference
-
 This document collects the hardware details, stock firmware/XML evidence, kernel/Device Tree quirks, mixer tables, and diagnostic commands behind the [Audio](Audio-Setup) setup.
 
 ---
