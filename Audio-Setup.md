@@ -28,7 +28,7 @@ Qualcomm's QDSP6 audio stack uses **ALSA Dynamic PCM (DPCM)**, which splits audi
 
 
 
-<img width="1344" height="756" alt="audio-architecture" src="https://github.com/user-attachments/assets/7be9eb5a-b5a3-48c0-9e5b-57d450593b0d" />
+<img width="1344" alt="audio-architecture" src="https://github.com/user-attachments/assets/7be9eb5a-b5a3-48c0-9e5b-57d450593b0d" />
 
 *(Note: The diagram above labels the codec `WCD9380`; hardware efuse verification confirmed the exact variant on this board is **`WCD9385`** — see [Audio Technical Reference](Audio-Technical-Reference).)*
 
