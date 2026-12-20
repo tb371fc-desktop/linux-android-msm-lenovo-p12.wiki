@@ -2,7 +2,7 @@
 
 <img width="800" alt="Screenshot" src="https://github.com/user-attachments/assets/64ae64fb-105f-4d28-8e8a-7b7e3b4193eb" />
 
-# ⚠️ **Battery & Charging Notice (Read Before Use)**
+# ⚠️ **Read Before Use**
 
 > [!WARNING]
 >
@@ -12,6 +12,9 @@
 > 3. **Configure UPower to `PowerOff` (or `Hibernate`)** — change `CriticalPowerAction` from `Sleep`/`HybridSleep` to `PowerOff` (or `Hibernate` if swap is configured) in `/etc/UPower/UPower.conf` so the tablet does not keep draining in RAM sleep.
 >
 > See [Battery, Charging & Power Safety](./Battery,-Charging-&-Power-Safety) for full test data and configuration details.
+
+> [!WARNING]
+> **Speaker Volume Precaution:** The 4× TFA9894 amplifiers run at very high hardware gain by default (audible speaker clicking at full volume and little perceived loudness gain above ~75%). Cap speaker output at **50%** in WirePlumber — see the [Audio Setup](Audio-Setup) guide for details.
 
 # Overview
 
