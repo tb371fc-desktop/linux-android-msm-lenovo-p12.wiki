@@ -46,6 +46,9 @@ Mainline Device Tree & kernel bring-up status for the **Lenovo Xiaoxin Pad Pro 1
 | **Type-C: Wall Charger (PD)** | ✅ Working | Negotiates USB-PD voltages (**9V** tested; 🧪 **12V** not tested yet). |
 | **Type-C: Alt-Modes (DisplayPort)** | ⚠️ Partial / Issues | An external DisplayPort monitor is detected, but no image is displayed yet. |
 | **Power Control & Physical Buttons** | ✅ Working | PM8150 Power-ON (`pon`) + GPIO keys: **Power**, **Volume Up**, and **Volume Down** buttons work; **reboot**, **poweroff**, and reboot modes (**bootloader** / **recovery**) confirmed working via PSCI. |
+| **Audio Playback (Speakers)** | ✅ Working | 4-channel speaker playback works and has been tested across all four outputs over Primary TDM (`Q6DSP` / `PRIMARY_TDM_RX_0`). |
+| **Smart Speaker Amplifiers (`4× TFA9894`)** | ✅ Working | Ported NXP TFA98xx driver (`v6.21.0`, originally from [Goodix-vas/tfa98xx](https://github.com/Goodix-vas/tfa98xx.git)) driving all four `TFA9894` amps on `i2c15` (`0x34`–`0x37`). |
+| **Microphones** | ✅ Working | Dual internal analog microphones (`AMIC1`, `AMIC5` via `WCD9385` over SoundWire + `LPASS TX Macro`) work and have been tested with stereo capture. |
 
 ---
 
@@ -53,8 +56,8 @@ Mainline Device Tree & kernel bring-up status for the **Lenovo Xiaoxin Pad Pro 1
 
 > Ordered by tentative priority.
 
-1. 📋 **Fast Battery Charging** — Enable auxiliary charger (`smb1396`)
-2. 📋 **Audio (Sound / Microphone)** — Speakers, audio routing, and microphones
+1. 📋 **Encrypted Partitions** — Support reading encrypted partitions, primarily to access original firmware files from the `vendor` partition
+2. 📋 **Fast Battery Charging** — Enable auxiliary charger (`smb1396`)
 3. 📋 **Pen Charger** — Stylus charging support
 4. 📋 **Sensors** — Accelerometer, gyroscope, magnetometer, etc.
 5. 📋 **SD Card** — External microSD slot
